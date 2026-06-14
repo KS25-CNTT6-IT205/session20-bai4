@@ -1,0 +1,10 @@
+[2026-06-14 20:03:38] - [INFO] - Coach viewed the team roster.
+[2026-06-14 20:04:20] - [INFO] - Signed new player zeus with salary 4500.0
+[2026-06-14 20:04:32] - [WARNING] - Failed to sign player - Duplicate player ID P01
+[2026-06-14 20:05:06] - [WARNING] - Failed to sign player - Invalid salary input
+[2026-06-14 20:05:12] - [INFO] - Signed new player Gumayusi with salary 5000.0
+[2026-06-14 20:06:01] - [INFO] - Signed new player Canyon with salary 5500.0
+[2026-06-14 20:06:39] - [INFO] - Updated player P01 salary from 5000.0 to 5500.0
+[2026-06-14 20:07:03] - [INFO] - Updated player P01 status to Benched
+[2026-06-14 20:08:04] - [INFO] - Generated monthly payroll report. Total: 11500.0
+[2026-06-14 20:12:04] - [INFO] - System shutdown.
